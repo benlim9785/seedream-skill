@@ -1,0 +1,26 @@
+{
+  "credentials": {
+    "api_key": ""
+  },
+  "models": {
+    "default": "seedream-5-0-lite",
+    "seedream-5-0-lite": {
+      "model_id": "seedream-5-0-lite-260128",
+      "endpoint_id": "",
+      "supports_output_format": true
+    },
+    "seedream-4-5": {
+      "model_id": "seedream-4-5-251128",
+      "endpoint_id": "",
+      "supports_output_format": false
+    }
+  },
+  "defaults": {
+    "size": "2K",
+    "watermark": false,
+    "response_format": "url",
+    "output_format": "png",
+    "sequential_image_generation": "disabled",
+    "max_images": 1
+  }
+}
